@@ -5,3 +5,8 @@ Welcome to the ReactNative wiki!
 (https://medium.com/reactnative/background-images-in-react-native-191f3ed95a45)
 # redux-persist
 https://github.com/rt2zz/redux-persist
+
+#navigator 
+https://reactnavigation.org/docs/en/navigating.html
+https://wix.github.io/react-native-navigation/#/screen-api
+https://github.com/wix/react-native-navigation/blob/master/docs/styling-the-navigator.md
