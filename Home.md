@@ -10,3 +10,5 @@ https://github.com/rt2zz/redux-persist
 https://reactnavigation.org/docs/en/navigating.html
 https://wix.github.io/react-native-navigation/#/screen-api
 https://github.com/wix/react-native-navigation/blob/master/docs/styling-the-navigator.md
+#chart
+https://github.com/wuxudong/react-native-charts-wrapper/blob/master/docs.md
