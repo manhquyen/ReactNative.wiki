@@ -1,6 +1,7 @@
 Welcome to the ReactNative wiki!
 #  guide React native]
 (https://facebook.github.io/react-native/docs/getting-started)
+ https://www.decoide.org/react-native/docs/getting-started.html#content
 # transparent and background image
 (https://medium.com/reactnative/background-images-in-react-native-191f3ed95a45)
 # redux-persist
